@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOGUEVAULT | Trendy Fashion Brand</title>
+  <meta name="description" content="VOGUEVAULT is a trendy fashion label blending street energy with modern luxury." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">VOGUE<span>VAULT</span></div>
+    <nav class="nav">
+      <a href="#collection">Collection</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#russian-edit">Russian Edit</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="menuBtn" class="menu-btn" aria-label="Open Menu">Menu</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">NEW SEASON 2026</p>
+      <h1>Style That Moves With Your Mood</h1>
+      <p>
+        Discover elevated streetwear and statement silhouettes designed for bold,
+        confident expression.
+      </p>
+      <div class="hero-actions">
+        <a href="#collection" class="btn btn-primary">Shop The Drop</a>
+        <a href="#lookbook" class="btn btn-ghost">View Lookbook</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="collection" class="section">
+      <div class="section-head">
+        <p class="eyebrow">TRENDING NOW</p>
+        <h2>Featured Collection</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-visual visual-1"></div>
+          <h3>Midnight Oversized Blazer</h3>
+          <p>Tailored confidence with a relaxed edge.</p>
+          <span>$129</span>
+        </article>
+        <article class="card">
+          <div class="card-visual visual-2"></div>
+          <h3>Neo Cargo Utility Pants</h3>
+          <p>Functional fit, city-ready attitude.</p>
+          <span>$89</span>
+        </article>
+        <article class="card">
+          <div class="card-visual visual-3"></div>
+          <h3>Cloud Knit Crop Hoodie</h3>
+          <p>Soft layering with a sculpted profile.</p>
+          <span>$69</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="lookbook" class="section lookbook">
+      <div class="lookbook-text">
+        <p class="eyebrow">EDITORIAL VIBE</p>
+        <h2>Street Luxe Lookbook</h2>
+        <p>
+          Crafted for trendsetters who blend casual with couture. Every piece is
+          designed to create a signature visual story.
+        </p>
+      </div>
+      <div class="lookbook-grid">
+        <div class="tile tile-a"></div>
+        <div class="tile tile-b"></div>
+        <div class="tile tile-c"></div>
+      </div>
+    </section>
+
+    <section id="russian-edit" class="section russian-edit">
+      <div class="section-head">
+        <p class="eyebrow">MOSCOW NIGHTS</p>
+        <h2>Russian Street Couture Edit</h2>
+      </div>
+      <div class="russian-grid">
+        <div class="russian-tile ru-1"></div>
+        <div class="russian-tile ru-2"></div>
+        <div class="russian-tile ru-3"></div>
+        <div class="russian-tile ru-4"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <p class="eyebrow">OUR DNA</p>
+      <h2>Built For The New Fashion Generation</h2>
+      <p>
+        VOGUEVAULT is an independent fashion brand inspired by runway detail,
+        street culture, and digital-era individuality. We create premium pieces
+        with modern cuts and expressive textures.
+      </p>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div>
+      <h3>Join The Inner Circle</h3>
+      <p>Get first access to exclusive drops and private offers.</p>
+    </div>
+    <form class="newsletter" id="newsletterForm">
+      <input type="email" id="emailInput" placeholder="Enter your email" required />
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+    <p id="formMessage" class="form-message"></p>
+    <small>© 2026 VOGUEVAULT. All rights reserved.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
